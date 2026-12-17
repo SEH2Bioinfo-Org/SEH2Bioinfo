@@ -1,0 +1,211 @@
+# Web v2 de SEH²Bioinfo: es un sitio estático (index.html + img/), no se arma nada.
+[build]
+  publish = "."
+  command = ""
+
+# Direcciones de la web anterior (Hugo) que llevan a la sección nueva equivalente.
+[[redirects]]
+  from = "/cc"
+  to = "/#conducta"
+  status = 301
+
+[[redirects]]
+  from = "/cc/*"
+  to = "/#conducta"
+  status = 301
+
+[[redirects]]
+  from = "/mentoreo"
+  to = "/#mentoreo"
+  status = 301
+
+[[redirects]]
+  from = "/mentoreo/*"
+  to = "/#mentoreo"
+  status = 301
+
+[[redirects]]
+  from = "/divulgacion"
+  to = "/#divulgacion"
+  status = 301
+
+[[redirects]]
+  from = "/divulgacion/*"
+  to = "/#divulgacion"
+  status = 301
+
+[[redirects]]
+  from = "/2022_programa"
+  to = "/#s2022"
+  status = 301
+
+[[redirects]]
+  from = "/2022_programa/*"
+  to = "/#s2022"
+  status = 301
+
+[[redirects]]
+  from = "/2022_posters"
+  to = "/#s2022-posters"
+  status = 301
+
+[[redirects]]
+  from = "/2022_posters/*"
+  to = "/#s2022-posters"
+  status = 301
+
+[[redirects]]
+  from = "/2022_patrocinadores"
+  to = "/#s2022-patrocinadores"
+  status = 301
+
+[[redirects]]
+  from = "/2022_patrocinadores/*"
+  to = "/#s2022-patrocinadores"
+  status = 301
+
+[[redirects]]
+  from = "/event/2022"
+  to = "/#s2022"
+  status = 301
+
+[[redirects]]
+  from = "/event/2022/*"
+  to = "/#s2022"
+  status = 301
+
+[[redirects]]
+  from = "/2025_programa"
+  to = "/#s2025"
+  status = 301
+
+[[redirects]]
+  from = "/2025_programa/*"
+  to = "/#s2025"
+  status = 301
+
+[[redirects]]
+  from = "/2025_posters"
+  to = "/#s2025-posters"
+  status = 301
+
+[[redirects]]
+  from = "/2025_posters/*"
+  to = "/#s2025-posters"
+  status = 301
+
+[[redirects]]
+  from = "/2025_patrocinadores"
+  to = "/#s2025-patrocinadores"
+  status = 301
+
+[[redirects]]
+  from = "/2025_patrocinadores/*"
+  to = "/#s2025-patrocinadores"
+  status = 301
+
+[[redirects]]
+  from = "/event/2025"
+  to = "/#s2025"
+  status = 301
+
+[[redirects]]
+  from = "/event/2025/*"
+  to = "/#s2025"
+  status = 301
+
+[[redirects]]
+  from = "/event"
+  to = "/#simposio"
+  status = 301
+
+[[redirects]]
+  from = "/event/*"
+  to = "/#simposio"
+  status = 301
+
+[[redirects]]
+  from = "/authors"
+  to = "/#rsgs"
+  status = 301
+
+[[redirects]]
+  from = "/authors/*"
+  to = "/#rsgs"
+  status = 301
+
+[[redirects]]
+  from = "/publication"
+  to = "/#publicacion"
+  status = 301
+
+[[redirects]]
+  from = "/publication/*"
+  to = "/#publicacion"
+  status = 301
+
+[[redirects]]
+  from = "/post"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/post/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/courses"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/courses/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/project"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/project/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/slides"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/slides/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/admin"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/admin/*"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/uploads"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/uploads/*"
+  to = "/"
+  status = 301
+
+# Cualquier otra dirección que no exista muestra el inicio.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 404
